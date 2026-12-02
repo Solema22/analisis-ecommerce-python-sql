@@ -1,0 +1,13 @@
+id_pedido,fecha,producto,categoria,canal_venta,estado_envio,cantidad,precio_unitario
+1001,2026-10-02,  auriculares bluetooth ,Electronica,App Movil,Entregado,2,45000
+1002,2026-10-05,zapatillas running,indumentaria,Web,Entregado,1,120000
+1003,2026-10-08,  Smartwatch Deportivo ,ELECTRONICA,App Movil,Demorado,1,95000
+1004,2026-10-12,Cafetera Express,hogar,Web,Entregado,1,180000
+1005,2026-10-15,  auriculares bluetooth ,Electronica,Marketplace,En Camino,3,45000
+1006,2026-10-18,Mochila Urbana,Indumentaria,Web,Entregado,2,
+1007,2026-11-01,Teclado Mecanico,electronica,App Movil,Entregado,2,75000
+1008,2026-11-04,Silla Gamer,Hogar,Marketplace,Demorado,1,310000
+1009,2026-11-09,zapatillas running,INDUMENTARIA,App Movil,Entregado,2,120000
+1010,2026-11-14,Cafetera Express,Hogar,Web,Entregado,1,180000
+1011,2026-11-20,  Smartwatch Deportivo ,Electronica,Marketplace,Entregado,2,95000
+1012,2026-11-25,Mochila Urbana,indumentaria,App Movil,En Camino,3,55000
